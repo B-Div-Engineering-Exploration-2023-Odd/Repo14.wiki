@@ -1,0 +1,3 @@
+# Need Statement
+
+A  automobile company manufactures heavy weight products per day ,on public demand . workers of that company are not able to lift those heavy weight products , so the company is facing problems in shifting and aranging  those products .So the owner of that company wants a stacking robot which helps in picking and shifting the products from one place to another , and which reduces the workers load .   
