@@ -5,3 +5,5 @@
 ## Flow chart
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo14/assets/146203441/a663b95a-0e52-4c56-8088-23415e5018ee)
 
+##circuit diagram
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo14/assets/146503303/b7b5b43d-f055-4218-9a29-246764b1be8e)
